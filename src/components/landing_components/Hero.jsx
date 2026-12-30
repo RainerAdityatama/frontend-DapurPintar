@@ -1,5 +1,6 @@
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import HeroMeal1 from '../../assets/hero_kos_meal_prep_1793104917341.jpg'
 
 export default function Hero() {
     return (
@@ -44,7 +45,7 @@ export default function Hero() {
                         <div className="relative bg-surface border border-line p-3 rounded-lg shadow-sm">
                             <div className="relative aspect-16/10 overflow-hidden rounded-md bg-brand-light border border-line">
                                 <img
-                                    src="/src/assets/hero_kos_meal_prep_1793104917341.jpg"
+                                    src={HeroMeal1}
                                     alt="Bahan segar masakan kos: tempe, tahu, sayuran hijau, telur, dan cabai"
                                     referrerPolicy="no-referrer"
                                     className="w-full h-full object-cover"

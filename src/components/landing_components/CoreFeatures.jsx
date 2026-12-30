@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { CORE_FEATURES_LIST, SAMPLE_MEAL_SLOTS } from '../../data/mockData';
 import { Link } from 'react-router-dom';
+import HeroMeal2 from '../../assets/feature_market_grocery_1793104917554.jpg'
 
 export default function CoreFeatures() {
     // Interactive Simulator State
@@ -307,7 +308,7 @@ export default function CoreFeatures() {
                             <div>
                                 <div className="relative aspect-4/3 rounded-md overflow-hidden border border-line mb-4 bg-bg-base">
                                     <img
-                                        src="/src/assets/feature_market_grocery_1793104917554.jpg"
+                                        src={HeroMeal2}
                                         alt="Tas belanja pasar tradisional isi sayuran segar dan catatan belanja"
                                         referrerPolicy="no-referrer"
                                         className="w-full h-full object-cover"
